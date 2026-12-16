@@ -23,7 +23,7 @@
 	<key>openTypeHeadLowestRecPPEM</key>
 	<integer>6</integer>
 	<key>openTypeHheaAscender</key>
-	<integer>730</integer>
+	<integer>830</integer>
 	<key>openTypeHheaCaretOffset</key>
 	<integer>0</integer>
 	<key>openTypeHheaCaretSlopeRise</key>
@@ -31,7 +31,7 @@
 	<key>openTypeHheaCaretSlopeRun</key>
 	<integer>0</integer>
 	<key>openTypeHheaDescender</key>
-	<integer>-250</integer>
+	<integer>-150</integer>
 	<key>openTypeHheaLineGap</key>
 	<integer>0</integer>
 	<key>openTypeNameLicense</key>
@@ -93,9 +93,9 @@
 	<key>openTypeOS2Type</key>
 	<array/>
 	<key>openTypeOS2TypoAscender</key>
-	<integer>750</integer>
+	<integer>850</integer>
 	<key>openTypeOS2TypoDescender</key>
-	<integer>-250</integer>
+	<integer>-150</integer>
 	<key>openTypeOS2TypoLineGap</key>
 	<integer>0</integer>
 	<key>openTypeOS2UnicodeRanges</key>
